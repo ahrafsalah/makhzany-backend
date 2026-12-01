@@ -9,11 +9,13 @@
     "seed": "node src/seed.js"
   },
   "dependencies": {
+    "@tanstack/vue-query": "^5.108.4",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "helmet": "^8.0.0",
     "mongoose": "^8.10.0",
-    "morgan": "^1.10.0"
+    "morgan": "^1.10.0",
+    "swagger-ui-express": "^5.0.1"
   }
 }
